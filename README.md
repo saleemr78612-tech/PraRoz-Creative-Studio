@@ -1,4 +1,4 @@
-# PraRoz-Creative-Studio
+# Epex3-Creative-Studio
 ## Web Design Landing Page
 
 A modern landing page built using HTML and CSS.
