@@ -13,8 +13,5 @@ A modern landing page built using HTML and CSS.
 - HTML5
 - CSS3
 
-### Preview
-(Add screenshot here)
-
 ### Author
 Saleem Raza
